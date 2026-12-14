@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /pruebas
+Sitemap: https://www.tactissimo.es/sitemap.xml
