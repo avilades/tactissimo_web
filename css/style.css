@@ -694,3 +694,9 @@ h1 em, h2 em { color: #9c7465; font-weight: 400; }
   .page-layout .whatsapp-text { display: none; }
   .page-layout .whatsapp-float-cta { width: 48px; justify-content: center; padding: 0; }
 }
+
+
+.whatsapp-consultation {
+  text-align: center;
+  margin: 40px 0;
+}
